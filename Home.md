@@ -1,0 +1,3 @@
+Welcome to the EasyChatGPT wiki!
+
+Adding some documentation here soon...
